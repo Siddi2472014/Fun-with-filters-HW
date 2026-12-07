@@ -29,7 +29,7 @@ def save_image(image):
     name=input("Enter a name for the image (without extension): ")
     name="".join(x for x in name if x.isalnum() or x in "_-")
     if name:
-        cv2.imwrite(f"images/{name}.png",image)
+        cv2.imwrite(f"{name}.png",image)
         print(f"Image saved as {name}.png")
 def interactive_color_filter(path):
     image=cv2.imread(path)
